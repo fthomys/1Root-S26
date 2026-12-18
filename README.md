@@ -2,6 +2,9 @@
 
 Universal 1Root app for supported **Samsung Galaxy** devices (S26 family / A36) based on **CVE-2026-99491**.
 
+> [!NOTE]
+> This is a fork of [`jonrazta89/1Root-S26`](https://github.com/jonrazta89/1Root-S26) that adds a verified device profile for the **Galaxy S26 Ultra `S948BXXU7ZZLF`** build (One UI 9.5 Beta 3). See the [`S948BXXU7ZZLF` row](#supported-devices--builds) below.
+
 > [!IMPORTANT]
 > For authorized security testing / research on devices you own only.
 

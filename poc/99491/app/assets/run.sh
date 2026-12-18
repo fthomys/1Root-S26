@@ -33,6 +33,9 @@ fi
 export CVE99491_MODULE="$D/ksu_module.bin"
 export CVE99491_SYMS="$D/ko-syms.txt"
 export CVE99491_KSUD_STAGE="$D/ksud"
+# Prefer the staged profile when present (app sets this too); without it the
+# binary falls back to its compiled-in defaults.
+[ -f "$D/profile.txt" ] && export CVE99491_PROFILE="$D/profile.txt"
 
 # Run exploit. It prints ROOT DONE on success.
 "$D/s26u_99491" 2>&1

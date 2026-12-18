@@ -13,6 +13,7 @@ Universal 1Root app for supported **Samsung Galaxy** devices (S26 family / A36) 
 | Galaxy S26 Ultra | SM-S948 | `S948BXXS7BZL3` | 17 | One UI 9.0 | Tested |
 | Galaxy S26 Ultra | SM-S948 | `S948USQU7ZZLC` | 17 | One UI 9.5 Beta 3 | Tested |
 | Galaxy S26 Ultra | SM-S948 | `S948BXXU7ZZLC` | 17 | One UI 9.5 Beta 3 | Tested |
+| Galaxy S26 Ultra | SM-S948 | `S948BXXU7ZZLF` | 17 | One UI 9.5 Beta 3 | Tested |
 | Galaxy S26+ | SM-S947 | `S947BXXU7ZZLC` | 17 | One UI 9.5 Beta 3 | Not tested |
 | Galaxy S26 | SM-S942 | `S942BXXU7ZZLC` | 17 | One UI 9.5 Beta 3 | Not tested |
 | Galaxy S26 FE | SM-S741 | `S741USQS4AZL3` | 17 | One UI 9.0 | Not tested |

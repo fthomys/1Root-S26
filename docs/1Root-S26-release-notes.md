@@ -1,3 +1,18 @@
+# 1Root-S26 v1.3 — Release Notes
+
+## Highlights
+- Added support for **S948BXXU7ZZLF** (S26 Ultra, One UI 9.5 Beta 3) — *Verified*.
+- Fixed the profile loader: the candidate array terminated on the first `NULL`
+  entry, so when `CVE99491_PROFILE` was unset the
+  `/data/local/tmp/cve99491/profile.txt` and `./profile.txt` fallbacks were never
+  tried (binary fell back to compiled defaults). `run.sh` now also exports
+  `CVE99491_PROFILE` when a staged profile is present.
+
+## Supported / bundled profiles (added in v1.3)
+- **S26 Ultra (SM-S948)** · Android 17 · One UI 9.5 Beta 3 · `S948BXXU7ZZLF` — *Verified*
+
+---
+
 # 1Root-S26 v1.2 — Release Notes
 
 ## Highlights

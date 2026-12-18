@@ -37,9 +37,9 @@ static inline void s26u_profile_init(void) {
     inited = 1;
     s26u_profile_set_defaults();
     const char *p = getenv("CVE99491_PROFILE");
-    const char *candidates[] = { p, "/data/local/tmp/cve99491/profile.txt", "./profile.txt", NULL };
+    const char *candidates[] = { p, "/data/local/tmp/cve99491/profile.txt", "./profile.txt" };
     int loaded = 0;
-    for (int i = 0; candidates[i]; i++) {
+    for (size_t i = 0; i < sizeof(candidates) / sizeof(candidates[0]); i++) {
         if (!candidates[i] || !candidates[i][0]) continue;
         if (s26u_profile_load(candidates[i]) == 0) {
             printf("[*] profile loaded: %s\n", candidates[i]);

@@ -29,10 +29,9 @@ jobs:
 
       - name: Install Android packages
         run: |
-          sdkmanager --channel=3 --install "platforms;android-37" "build-tools;37.0.0" "ndk;27.2.12479018" \
-          || { echo "::group::available packages"; \
-               sdkmanager --channel=3 --list 2>/dev/null | grep -iE 'platforms;android-|build-tools;3[5-9]' | sort -u | head -80; \
-               echo "::endgroup::"; exit 1; }
+          sdkmanager --channel=3 --install \
+            "platforms;android-37.0" "platforms;android-37.1" "platforms;android-37.2" \
+            "build-tools;37.0.0" "ndk;27.2.12479018"
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
